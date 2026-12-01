@@ -2,7 +2,7 @@ export interface ContactFormValues {
   name: string;
   email: string;
   message: string;
-  website: string;
+  extra: string;
 }
 
 export class ContactRequestError extends Error {

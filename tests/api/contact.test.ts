@@ -65,7 +65,7 @@ describe('POST /api/contact', () => {
   });
 
   it('descarta en silencio los envíos que completan el campo trampa', async () => {
-    const res = await handler.fetch(post({ ...valid, website: 'http://spam' }));
+    const res = await handler.fetch(post({ ...valid, extra: 'http://spam' }));
     expect(res.status).toBe(200);
     expect(ses.sent).toHaveLength(0);
   });

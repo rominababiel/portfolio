@@ -18,7 +18,7 @@ async function contact(request: Request): Promise<Response> {
   const parsed = parseContactInput(body);
   if (!parsed.ok) return json({ error: parsed.error }, 400);
 
-  if (parsed.value.website) return json({ ok: true }, 200);
+  if (parsed.value.extra) return json({ ok: true }, 200);
 
   try {
     await sendContactEmail({ ...buildContactEmail(parsed.value), replyTo: parsed.value.email });

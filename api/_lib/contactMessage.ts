@@ -2,7 +2,7 @@ export interface ContactInput {
   name: string;
   email: string;
   message: string;
-  website?: string;
+  extra?: string;
 }
 
 export const LIMITS = { name: 80, email: 254, message: 2000, minMessage: 10 } as const;
@@ -19,13 +19,13 @@ export function parseContactInput(body: unknown): { ok: true; value: ContactInpu
   const name = str(raw.name);
   const email = str(raw.email);
   const message = str(raw.message);
-  const website = str(raw.website);
+  const extra = str(raw.extra);
 
   if (name.length < 2 || name.length > LIMITS.name) return { ok: false, error: 'invalid-name' };
   if (!EMAIL_PATTERN.test(email) || email.length > LIMITS.email) return { ok: false, error: 'invalid-email' };
   if (message.length < LIMITS.minMessage || message.length > LIMITS.message) return { ok: false, error: 'invalid-message' };
 
-  return { ok: true, value: { name, email, message, website } };
+  return { ok: true, value: { name, email, message, extra } };
 }
 
 export function buildContactEmail({ name, email, message }: ContactInput): { subject: string; text: string } {

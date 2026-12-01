@@ -5,7 +5,7 @@ import { sendContactMessage, type ContactFormValues } from '@/services/contactSe
 
 type Status = 'idle' | 'loading' | 'success' | 'error';
 
-const EMPTY: ContactFormValues = { name: '', email: '', message: '', website: '' };
+const EMPTY: ContactFormValues = { name: '', email: '', message: '', extra: '' };
 
 const field =
   'w-full rounded-[10px] border border-line bg-surface px-4 py-3 text-[16px] text-ink placeholder:text-ink-3/70 transition-colors duration-200 focus:border-accent';
@@ -72,8 +72,8 @@ export function ContactForm() {
         <textarea id="contact-message" name="message" required minLength={10} maxLength={2000} rows={5} value={values.message} onChange={update('message')} className={`${field} resize-y`} />
       </div>
       <div aria-hidden="true" className="absolute -left-[9999px] h-0 w-0 overflow-hidden">
-        <label htmlFor="contact-website">No completar</label>
-        <input id="contact-website" name="website" type="text" tabIndex={-1} autoComplete="off" value={values.website} onChange={update('website')} />
+        <label htmlFor="contact-extra">Dejar vacío</label>
+        <input id="contact-extra" name="extra" type="text" tabIndex={-1} autoComplete="off" value={values.extra} onChange={update('extra')} />
       </div>
       {error && (
         <p role="alert" className="text-[15px] text-[#b4232c]">
