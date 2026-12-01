@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rominababiel.vercel.app/sitemap.xml
+Sitemap: https://portfolio-rominababiel.vercel.app/sitemap.xml

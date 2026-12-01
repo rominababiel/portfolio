@@ -16,7 +16,7 @@ export const profile: Profile = {
   linkedin: 'https://linkedin.com/in/rominababiel',
   cvPath: '/cv/CV_Romina_Babiel.pdf',
   cvFileName: 'CV Romina Babiel.pdf',
-  siteUrl: 'https://rominababiel.vercel.app',
+  siteUrl: 'https://portfolio-rominababiel.vercel.app',
   stack: [
     { group: 'Frontend', items: ['React', 'TypeScript', 'JavaScript', 'Tailwind CSS'] },
     { group: 'Backend', items: ['Node.js', 'Express', 'APIs REST'] },

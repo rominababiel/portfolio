@@ -2,7 +2,7 @@
 
 Portfolio personal de Romina Babiel, desarrolladora Full Stack: presentación, stack y cinco proyectos con su caso, métricas y enlaces.
 
-**Producción:** https://rominababiel.vercel.app
+**Producción:** https://portfolio-rominababiel.vercel.app
 
 ## Stack
 
