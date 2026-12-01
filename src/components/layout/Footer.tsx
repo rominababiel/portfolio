@@ -1,5 +1,6 @@
 import { asset } from '@/utils/asset';
 import { profile } from '@/content/profile';
+import { ContactForm } from '@/components/contact/ContactForm';
 
 export function Footer() {
   return (
@@ -11,7 +12,7 @@ export function Footer() {
             Contame en qué estás trabajando.
           </h2>
           <p className="max-w-[420px] text-[16px] leading-[1.55] text-ink-3">
-            Si tenés una búsqueda o un proyecto en el que pueda sumar, escribime por LinkedIn.
+            Si tenés una búsqueda o un proyecto en el que pueda sumar, escribime por acá o por LinkedIn.
           </p>
           <div className="mt-2 flex gap-6 text-[16px]">
             <a href={profile.github} target="_blank" rel="noreferrer" className="transition-colors duration-200 hover:text-accent">
@@ -25,6 +26,7 @@ export function Footer() {
             </a>
           </div>
         </div>
+        <ContactForm />
       </div>
     </footer>
   );
